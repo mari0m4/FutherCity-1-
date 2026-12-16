@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FutureCity</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <div class="logo">
+        <div class="logo-icon">✦</div>
+
+        <div>
+            <h3>FutureCity</h3>
+            <span>Digital City 2040</span>
+        </div>
+    </div>
+
+    <div class="nav-buttons">
+
+        <button id="themeBtn" class="icon-btn">
+            ☾
+        </button>
+
+        <button class="profile-btn">
+            <span class="avatar">M</span>
+            My City
+        </button>
+
+    </div>
+
+</header>
+
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="subtitle">
+            WELCOME TO THE FUTURE
+        </span>
+
+        <h1>
+            Build a city
+            <br>
+            <span>you want to live in.</span>
+        </h1>
+
+        <p>
+            Explore a digital city where health, learning,
+            careers, finance and sustainability work together.
+        </p>
+
+        <div class="hero-buttons">
+
+            <button class="primary-btn" id="exploreBtn">
+                Explore City →
+            </button>
+
+            <button class="secondary-btn" id="tourBtn">
+                Take a Tour
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- CITY -->
+
+    <div class="city">
+
+        <div class="moon">◐</div>
+
+        <div class="building building1">
+            <i></i><i></i><i></i>
+        </div>
+
+        <div class="building building2">
+            <i></i><i></i><i></i><i></i>
+        </div>
+
+        <div class="building building3">
+            <i></i><i></i>
+        </div>
+
+        <div class="building building4">
+            <i></i><i></i><i></i>
+        </div>
+
+        <div class="building building5">
+            <i></i><i></i><i></i><i></i>
+        </div>
+
+        <div class="road road1"></div>
+        <div class="road road2"></div>
+
+        <span class="city-name">
+            NOVA DISTRICT
+        </span>
+
+    </div>
+
+</section>
+
+
+<!-- STATS -->
+
+<section class="stats" id="city">
+
+    <div class="stat">
+
+        <div class="stat-icon">🌱</div>
+
+        <div>
+            <strong id="ecoValue">72%</strong>
+            <small>Eco Score</small>
+        </div>
+
+    </div>
+
+
+    <div class="stat">
+
+        <div class="stat-icon">👥</div>
+
+        <div>
+            <strong>128K</strong>
+            <small>Citizens</small>
+        </div>
+
+    </div>
+
+
+    <div class="stat">
+
+        <div class="stat-icon">⚡️</div>
+
+        <div>
+            <strong>94%</strong>
+            <small>Clean Energy</small>
+        </div>
+
+    </div>
+
+
+    <div class="stat">
+
+        <div class="stat-icon">🏆</div>
+
+        <div>
+            <strong id="levelValue">Level 8</strong>
+            <small>City Level</small>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- DISTRICTS -->
+
+<section class="district-section">
+
+    <div class="section-header">
+
+        <div>
+
+            <span class="subtitle">
+                DISCOVER THE DISTRICTS
+            </span>
+
+            <h2>
+                Everything your future needs.
+            </h2>
+
+        </div>
+
+
+        <div class="search">
+
+            🔍
+
+            <input
+                id="searchInput"
+                type="text"
+                placeholder="Search districts..."
+            >
+
+        </div>
+
+    </div>
+
+
+    <div class="district-grid" id="districtGrid">
+
+
+        <!-- HEALTH -->
+
+        <div
+            class="district-card"
+            data-name="health"
+        >
+
+            <div class="card-header">
+
+                <div class="district-icon">
+                    ✚
+                </div>
+
+                <span class="status">
+                    ● OPEN
+                </span>
+
+            </div>
+
+            <h3>
+                Health Hub
+            </h3>
+
+            <p>
+                Track wellness goals, discover healthy habits
+                and explore your digital health dashboard.
+            </p>
+            <div class="card-footer">
+
+                <span>
+                    24/7 services
+                </span>
+
+                <button
+                    class="open-btn"
+                    data-district="Health Hub"
+                >
+                    Open →
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- LEARNING -->
+
+        <div
+            class="district-card"
+            data-name="learning education"
+        >
+
+            <div class="card-header">
+
+                <div class="district-icon">
+                    ⌘
+                </div>
+
+                <span class="status">
+                    ● OPEN
+                </span>
+
+            </div>
+
+            <h3>
+                Learning Hub
+            </h3>
+
+            <p>
+                Build skills with learning paths,
+                progress tracking and personal study goals.
+            </p>
+
+            <div class="card-footer">
+
+                <span>
+                    36 learning paths
+                </span>
+
+                <button
+                    class="open-btn"
+                    data-district="Learning Hub"
+                >
+                    Open →
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- CAREER -->
+
+        <div
+            class="district-card"
+            data-name="career jobs work"
+        >
+
+            <div class="card-header">
+
+                <div class="district-icon">
+                    ◈
+                </div>
+
+                <span class="status">
+                    ● OPEN
+                </span>
+
+            </div>
+
+            <h3>
+                Career Center
+            </h3>
+
+            <p>
+                Discover opportunities, organize applications
+                and build your professional profile.
+            </p>
+
+            <div class="card-footer">
+
+                <span>
+                    2,400+ opportunities
+                </span>
+
+                <button
+                    class="open-btn"
+                    data-district="Career Center"
+                >
+                    Open →
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- FINANCE -->
+
+        <div
+            class="district-card"
+            data-name="finance money"
+        >
+
+            <div class="card-header">
+
+                <div class="district-icon">
+                    $
+                </div>
+
+                <span class="status">
+                    ● OPEN
+                </span>
+
+            </div>
+
+            <h3>
+                Finance District
+            </h3>
+
+            <p>
+                Visualize spending, set saving goals
+                and learn practical money skills.
+            </p>
+
+            <div class="card-footer">
+
+                <span>
+                    Smart budget tools
+                </span>
+
+                <button
+                    class="open-btn"
+                    data-district="Finance District"
+                >
+                    Open →
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- ECO -->
+
+        <div
+            class="district-card"
+            data-name="environment eco green"
+        >
+
+            <div class="card-header">
+
+                <div class="district-icon">
+                    ♧
+                </div>
+
+                <span class="status green">
+                    ● GREEN
+                </span>
+
+            </div>
+
+            <h3>
+                Eco District
+            </h3>
+
+            <p>
+                Complete green challenges and help your city
+                improve its sustainability score.
+            </p>
+
+            <div class="card-footer">
+
+                <span>
+                    Green challenges
+                </span>
+
+                <button
+                    class="open-btn"
+                    data-district="Eco District"
+                >
+                    Open →
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- CREATIVE -->
+         <div
+            class="district-card"
+            data-name="creative art design"
+        >
+
+            <div class="card-header">
+
+                <div class="district-icon">
+                    ✦
+                </div>
+
+                <span class="status">
+                    ● OPEN
+                </span>
+
+            </div>
+
+            <h3>
+                Creative Studio
+            </h3>
+
+            <p>
+                A digital space for design, ideas,
+                inspiration and creative experiments.
+            </p>
+
+            <div class="card-footer">
+
+                <span>
+                    Idea gallery
+                </span>
+
+                <button
+                    class="open-btn"
+                    data-district="Creative Studio"
+                >
+                    Open →
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CHALLENGE -->
+
+<section class="challenge">
+
+    <div>
+
+        <span class="subtitle">
+            CITY CHALLENGE
+        </span>
+
+        <h2>
+            Make your city better today.
+        </h2>
+
+        <p>
+            Complete a simple challenge and earn
+            Eco Points. Your progress is saved automatically.
+        </p>
+
+    </div>
+
+
+    <div class="challenge-box">
+
+        <div class="challenge-icon">
+            🌿
+        </div>
+
+        <div class="challenge-info">
+
+            <strong>
+                Walk for 20 minutes
+            </strong>
+
+            <span>
+                +25 Eco Points
+            </span>
+
+        </div>
+
+        <button
+            class="primary-btn"
+            id="completeChallenge"
+        >
+            Complete
+        </button>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- MODAL -->
+
+<div class="modal" id="modal">
+
+    <div class="modal-box">
+
+        <button
+            class="close"
+            id="closeModal"
+        >
+            ×
+        </button>
+
+        <div
+            class="modal-icon"
+            id="modalIcon"
+        >
+            ✦
+        </div>
+
+        <span class="subtitle">
+            DISTRICT ACCESS
+        </span>
+
+        <h2 id="modalTitle">
+            District
+        </h2>
+
+        <p id="modalText">
+            Welcome to your district.
+        </p>
+
+
+        <div class="modal-stats">
+
+            <div>
+                <strong>92%</strong>
+                <small>Efficiency</small>
+            </div>
+
+            <div>
+                <strong>24/7</strong>
+                <small>Availability</small>
+            </div>
+
+            <div>
+                <strong>+18</strong>
+                <small>City Points</small>
+            </div>
+
+        </div>
+
+
+        <button
+            class="primary-btn full"
+            id="modalAction"
+        >
+            Enter District
+        </button>
+
+    </div>
+
+</div>
+
+
+<footer>
+
+    <div class="logo">
+
+        <div class="logo-icon">
+            ✦
+        </div>
+
+        <div>
+            <h3>FutureCity</h3>
+            <span>Front-End Project</span>
+        </div>
+
+    </div>
+
+    <p>
+        © 2026 FutureCity
+    </p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
